@@ -7,3 +7,4 @@
   - [API document](https://github.com/codestates/WeGreen/wiki/API-Documents)
   - [Prototype](https://github.com/codestates/WeGreen/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/WeGreen/wiki/Wireframe)
+  - [Tech stack](https://github.com/codestates/WeGreen/wiki/Tech-Stack)
