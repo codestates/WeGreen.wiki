@@ -1,9 +1,7 @@
 - [Home](https://github.com/codestates/WeGreen/wiki)
 
-- [Team Rule](https://github.com/codestates/WeGreen/wiki/Team-Rule)
-
-- [Requirements](https://github.com/codestates/WeGreen/wiki/Requirements)
-
-- [DB diagram](https://github.com/codestates/WeGreen/wiki/DB-Schema)
-
-- [API document](https://github.com/codestates/WeGreen/wiki/API-Documents)
+- Project
+  - [Team Rule](https://github.com/codestates/WeGreen/wiki/Team-Rule)
+  - [Requirements](https://github.com/codestates/WeGreen/wiki/Requirements)
+  - [DB diagram](https://github.com/codestates/WeGreen/wiki/DB-Schema)
+  - [API document](https://github.com/codestates/WeGreen/wiki/API-Documents)
