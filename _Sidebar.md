@@ -5,3 +5,5 @@
 - [Requirements](https://github.com/codestates/WeGreen/wiki/Requirements)
 
 - [DB diagram](https://github.com/codestates/WeGreen/wiki/DB-Schema)
+
+- [API document](https://github.com/codestates/WeGreen/wiki/API-Documents)
