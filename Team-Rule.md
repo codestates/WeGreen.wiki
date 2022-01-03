@@ -36,7 +36,11 @@
 
 `!BREAKING CHANGE: API arguments 변경`
 
+`Setting: 서버 라우팅 및 DB 연결`
+
 ![커밋 메세지](https://user-images.githubusercontent.com/89366567/147531580-e27961cc-ea85-4682-a473-ff53394344f9.png)
+
+ 
 
 ## **Lint 규칙**
 
