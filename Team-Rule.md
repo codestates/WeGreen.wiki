@@ -77,6 +77,7 @@
 |dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
 |setting|setting/이름|개발 환경 설정<br>개발 시작 시 설정하는 브랜치|
 |feature|feature/이슈번호-이름<br>feature/1-branch-name|dev에 병합|
+|fix|fix/이름|dev에 병합|
 |hotfix|hotfix/이슈번호<br>hotfix/#911|main에 병합|
 
 
