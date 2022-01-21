@@ -1,5 +1,6 @@
 - [Home](https://github.com/codestates/WeGreen/wiki)
 - 팀
+  - [Team Introduction](https://github.com/codestates/WeGreen/wiki/Team-Rule)
   - [Team Rule](https://github.com/codestates/WeGreen/wiki/Team-Rule)
 - 기획
   - [Requirements](https://github.com/codestates/WeGreen/wiki/Requirements)
