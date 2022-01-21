@@ -6,6 +6,7 @@
   - [Requirements](https://github.com/codestates/WeGreen/wiki/Requirements)
   - [DB Diagram](https://github.com/codestates/WeGreen/wiki/DB-Schema)
   - [API Document](https://github.com/codestates/WeGreen/wiki/API-Documents)
-  - [Prototype](https://github.com/codestates/WeGreen/wiki/Prototype)
+  - [Flow Chart](https://github.com/codestates/WeGreen/wiki/Flow-Chart)
   - [Wireframe](https://github.com/codestates/WeGreen/wiki/Wireframe)
+  - [Prototype](https://github.com/codestates/WeGreen/wiki/Prototype)
   - [Tech Stack](https://github.com/codestates/WeGreen/wiki/Tech-Stack)
