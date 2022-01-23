@@ -1,3 +1,4 @@
-![WeGreen API 2](https://user-images.githubusercontent.com/85486762/147726164-71003012-42df-43df-8f5a-933469c961e2.png)
+![WeGreen API](https://user-images.githubusercontent.com/78324481/150671021-0a323a79-5542-4195-afd4-73f930edc17a.png)
+
 
 [API Document](https://bora-yoon.gitbook.io/wegreen/)
