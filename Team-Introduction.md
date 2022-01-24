@@ -82,27 +82,29 @@
     A. 답변을 적어주세요.
     
 
-### 팀원 : 성함
+### 팀원 : 이지영
 
 ---
 
-[]()
+![이지영](https://user-images.githubusercontent.com/78324481/150752039-a09d2dad-c2ca-4a8f-a3ba-cea2157b1214.jpg)
 
-## 본인의 사진을 올려주세요.
-( 배경이 너무 많이 나오는 사진은 적합하지 않습니다. )
+- Role : Team Member
 
-- Role : Team Leader? / Team Member?
-- Position : Back-end? / Front-end? / Full Stack?
-- Stack : 자신이 프로젝트에서 사용한 스택을 적어주세요
+- Position : Front-end
+
+- Stack : **`JavaScript`, `React`, `React Hooks`, `React Router`, `Redux`, `Redux-Persist`, `Styled-Components`, `Axios`, `AOS`
 - Works : 자신이 프로젝트에서 구현한 기능을 적어주세요
-    1. 기능1
-    2. 기능2
-    3. 기능3
-    4. 기능4
-- Tech-Presentation Topic :  기술 발표 주제를 적어주세요
-    
-    []()
-    
-    Q. 질문을 적어주세요.
-    
-    A. 답변을 적어주세요.
+&nbsp; &nbsp; - 공통 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 기초 세팅 및 정리<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 Wireframe, Prototype 작성<br>
+&nbsp; &nbsp; - 클라이언트<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 홈페이지 구현 및 `AOS`를 사용한 스크롤 애니메이션 적용<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 반응형 네비게이션 바 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 로그인, 회원가입 페이지 구현 및 폼 유효성 검사 적용<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - `Redux-Persist`를 사용하여 로그인 정보를 유지하도록 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 검색 결과 페이지 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 개별 챌린지 페이지 전체 레이아웃 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 댓글 보기/작성/수정/삭제 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 마이페이지 SVG 일러스트 애니메이션 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 재사용 가능한 SVG 아이콘 컴포넌트 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 로딩 중 메시지와 로딩 후 결과 데이터가 없을 때 메시지 구현<br>
