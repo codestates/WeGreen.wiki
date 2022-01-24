@@ -86,25 +86,33 @@
 
 ---
 
-![이지영](https://user-images.githubusercontent.com/78324481/150752039-a09d2dad-c2ca-4a8f-a3ba-cea2157b1214.jpg)
+<img width="320" alt="이지영" src="https://user-images.githubusercontent.com/78324481/150752039-a09d2dad-c2ca-4a8f-a3ba-cea2157b1214.jpg" />
 
 - Role : Team Member
 
 - Position : Front-end
 
-- Stack : **`JavaScript`, `React`, `React Hooks`, `React Router`, `Redux`, `Redux-Persist`, `Styled-Components`, `Axios`, `AOS`
-- Works : 자신이 프로젝트에서 구현한 기능을 적어주세요
+- Stack : **`JavaScript`, `React`, `React Hooks`, `React Router`, `Redux`, `Redux-Persist`, `Styled-Components`, `Axios`, `AOS`**
+
+<br>
+<details style='line-height: 1.5rem'>
+
+<summary> Works </summary>
+<div markdown='1'>
 &nbsp; &nbsp; - 공통 <br>
 &nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 기초 세팅 및 정리<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 Wireframe, Prototype 작성<br>
 &nbsp; &nbsp; - 클라이언트<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 홈페이지 구현 및 `AOS`를 사용한 스크롤 애니메이션 적용<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 홈페이지 구현 및 AOS를 사용한 스크롤 애니메이션 적용<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 반응형 네비게이션 바 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 로그인, 회원가입 페이지 구현 및 폼 유효성 검사 적용<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - `Redux-Persist`를 사용하여 로그인 정보를 유지하도록 구현<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - Redux-Persist를 사용하여 로그인 정보를 유지하도록 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 검색 결과 페이지 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 개별 챌린지 페이지 전체 레이아웃 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 댓글 보기/작성/수정/삭제 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 마이페이지 SVG 일러스트 애니메이션 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 재사용 가능한 SVG 아이콘 컴포넌트 구현<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 로딩 중 메시지와 로딩 후 결과 데이터가 없을 때 메시지 구현<br>
+</div>
+</details>
+<br>
