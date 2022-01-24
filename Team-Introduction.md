@@ -4,10 +4,14 @@
 ![신한결](https://user-images.githubusercontent.com/85486762/150732843-caf17cca-8e9b-4694-85dd-a031426fb46a.png)
 
 - Role : Team Leader
+
 - Position : Front-end
+
 - Stack : **`JavaScript`, `React`, `React Hooks`, `React Router`, `Redux`, `Styled-Components`, `Axios`, `AWS`(`CodePipeline`, `S3`, `CloudFront`, `Route53`)**
 
+<br>
 <details style='line-height: 1.5rem'>
+
 <summary> Works </summary>
 <div markdown='1'>
 &nbsp; &nbsp; - 공통 <br>
