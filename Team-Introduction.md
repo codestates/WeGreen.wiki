@@ -30,7 +30,7 @@
 </details>
 <br>
 
-### 팀원 : 성함
+### 팀원 : 강현규
 
 ---
 
@@ -39,9 +39,9 @@
 ## 본인의 사진을 올려주세요.
 ( 배경이 너무 많이 나오는 사진은 적합하지 않습니다. )
 
-- Role : Team Leader? / Team Member?
-- Position : Back-end? / Front-end? / Full Stack?
-- Stack : 자신이 프로젝트에서 사용한 스택을 적어주세요
+- Role : Team Member
+- Position : Back-end
+- Stack : : Node.js, Express, MySQL ,JWT,Bcrypt,OAuth2.0,Sequelize,AWS(EC2, RDS, Route53, ELB, ACM)
 - Works : 자신이 프로젝트에서 구현한 기능을 적어주세요
     1. 기능1
     2. 기능2
