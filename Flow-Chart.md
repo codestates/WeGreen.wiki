@@ -1,3 +1,3 @@
-![WeGreen Flow Chart](https://user-images.githubusercontent.com/85486762/150456415-ecae519c-4140-404e-84c4-a89c3a973a0f.jpg)
+![Flow Chart](https://user-images.githubusercontent.com/85486762/151088647-0986ae4e-b5f6-4b2a-b36e-d59b3ecb1176.png)
 
 [Flow Chart - Miro](https://miro.com/app/board/uXjVOTlAq3I=/?invite_link_id=13894818202)
