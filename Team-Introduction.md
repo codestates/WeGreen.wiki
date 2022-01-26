@@ -31,30 +31,28 @@
 <br>
 
 ### 팀원 : 강현규
+![16](https://user-images.githubusercontent.com/75550588/151130915-fb795831-8083-4b36-b29d-d3bf48559ead.jpg)
+- Role : Team Member
+- Position : Back-end
+- Stack : **`Node.js`, `Express`, `MySQL`, `Sequelize`, `JWT`, `Bcrypt`, `OAuth2.0`, `AWS(EC2, RDS,  Route53, ELB,ACM)
+`**
 
----
-
-[]()
-
-## 본인의 사진을 올려주세요.
-( 배경이 너무 많이 나오는 사진은 적합하지 않습니다. )
-
-- Role : Team Leader? / Team Member?
-- Position : Back-end? / Front-end? / Full Stack?
-- Stack : 자신이 프로젝트에서 사용한 스택을 적어주세요
-- Works : 자신이 프로젝트에서 구현한 기능을 적어주세요
-    1. 기능1
-    2. 기능2
-    3. 기능3
-    4. 기능4
-- Tech-Presentation Topic :  기술 발표 주제를 적어주세요
-    
-    []()
-    
-    Q. 질문을 적어주세요.
-    
-    A. 답변을 적어주세요.
-    
+<br>
+<details style='line-height: 1.5rem'>
+<summary> Works </summary>
+<div markdown='1'>
+&nbsp; &nbsp; - 공통 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; -백엔드 기초 환경 세팅 <br>
+&nbsp; &nbsp; - 백엔드 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 구글 소셜 로그인 구현 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 뱃지 랜덤 부여 기능 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 검색어로 챌린지 정보조회 기능 구현 <br>
+&nbsp; &nbsp; - 배포 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - AWS RDS 설정 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - AWS ELB, ACM, Route53를 이용한 HTTPS 배포 <br>
+</div>
+</details>
+<br>
 
 ### 팀원 : 윤보라
 
