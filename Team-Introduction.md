@@ -30,32 +30,6 @@
 </details>
 <br>
 
-### 팀원 : 강현규
-
----
-
-[]()
-
-## 본인의 사진을 올려주세요.
-( 배경이 너무 많이 나오는 사진은 적합하지 않습니다. )
-
-- Role : Team Member
-- Position : Back-end
-- Stack : : Node.js, Express, MySQL ,JWT,Bcrypt,OAuth2.0,Sequelize,AWS(EC2, RDS, Route53, ELB, ACM)
-- Works : 자신이 프로젝트에서 구현한 기능을 적어주세요
-    1. 기능1
-    2. 기능2
-    3. 기능3
-    4. 기능4
-- Tech-Presentation Topic :  기술 발표 주제를 적어주세요
-    
-    []()
-    
-    Q. 질문을 적어주세요.
-    
-    A. 답변을 적어주세요.
-    
-
 ### 팀원 : 성함
 
 ---
@@ -81,6 +55,36 @@
     
     A. 답변을 적어주세요.
     
+
+### 팀원 : 윤보라
+
+---
+
+<img width="320" alt="윤보라" src="https://user-images.githubusercontent.com/89366567/151122967-6227aeb3-d0d5-4911-acca-8faf2fee5e5d.png" />
+
+- Role : Team Member
+- Position : Back-end
+- Stack : **`Node.js`, `Express`, `MySQL`, `Sequelize`, `JWT`, `Bcrypt`, `OAuth2.0`, `node-cron`, `node-mailer`, `AWS(EC2, RDS, CodePipeline, Route53, ELB,ACM)`**
+
+<br>
+<details style='line-height: 1.5rem'>
+<summary> Works </summary>
+<div markdown='1'>
+&nbsp; &nbsp; - 공통 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 업데이트 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - API 문서 작성 (Gitbook) 및 tech stack 작성(CloudFront) <br>
+&nbsp; &nbsp; - 백엔드 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 사용자 관리 기능(회원가입,로그인,로그아웃,탈퇴) 및 소셜 로그인(카카오톡,네이버) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 사용자 정보(암호,별명,뱃지 등) 조회 및 업데이트 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 (정보 조회, 작성,수정,삭제, 참가) 및 체크인, 뱃지 획득 기능 구현 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 매월 1일 가입자에게 인기 챌린지 및 지난달 사용자가 참여한 챌린지 정보를 담은 이메일 자동발송 <br>
+&nbsp; &nbsp; - 배포 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - AWS EC2, RDS 설정 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - AWS ELB, ACM, Route53를 이용한 HTTPS 배포 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - AWS CodePipeline을 이용한 배포자동화 <br>
+</div>
+</details>
+<br>
 
 ### 팀원 : 이지영
 
