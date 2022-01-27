@@ -7,7 +7,7 @@
 
 - Position : Front-end
 
-- Stack : **`JavaScript`, `React`, `React Hooks`, `React Router`, `Redux`, `Styled-Components`, `Axios`, `AWS`(`CodePipeline`, `S3`, `CloudFront`, `Route53`)**
+- Stack : **`JavaScript`, `React`, `React Router`, `Redux`, `Styled-Components`, `AWS`(`CodePipeline`, `S3`, `CloudFront`, `Route53`)**
 
 <br>
 <details style='line-height: 1.5rem'>
