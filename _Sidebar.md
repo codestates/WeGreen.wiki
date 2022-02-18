@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/WeGreen/wiki/Team-Rule)
 - 기획
   - [Requirements](https://github.com/codestates/WeGreen/wiki/Requirements)
-  - [DB Diagram](https://github.com/codestates/WeGreen/wiki/DB-Schema)
+  - [DB Diagram](https://github.com/codestates/WeGreen/wiki/DB-Diagram)
   - [API Document](https://github.com/codestates/WeGreen/wiki/API-Document)
   - [Flow Chart](https://github.com/codestates/WeGreen/wiki/Flow-Chart)
   - [Wireframe](https://github.com/codestates/WeGreen/wiki/Wireframe)
