@@ -13,22 +13,22 @@
 <details style='line-height: 2rem'>
 
 <summary> Works </summary>
-<div markdown='1'>
-<li style='padding: 1rem 0'> 공통 </li>
-&nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 기초 세팅 및 정리<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 DB Diagram, Flow Chart 작성<br>
-&nbsp; &nbsp; - 클라이언트<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 기초 파일, 컴포넌트 구조 세팅<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 사용자페이지 <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - 사용자별 페이지 기능 구별 (자신, 다른 사용자) <br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 회원정보수정 페이지 <br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 생성 및 수정 페이지<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 페이지 정보 조회 및 체크인 기능<br>
-&nbsp; &nbsp; - 배포<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - AWS CodePipeline : GitHub - S3 배포 자동화<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - AWS CloudFront :  HTTPS 및 빠른 배포<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - AWS Route53 : 도메인 구입 및 HTTPS 인증서 발급<br>
-</div>
+
+- 공통
+  - GitHub 팀 Repository 기초 세팅 및 정리
+  - 프로젝트 DB Diagram, Flow Chart 작성<br>
+- 클라이언트
+  - 기초 파일, 컴포넌트 구조 세팅
+  - 사용자페이지
+    - 사용자별 페이지 기능 구별 (자신, 다른 사용자)
+  - 회원정보수정 페이지
+  - 챌린지 생성 및 수정 페이지
+    - 챌린지 페이지 정보 조회 및 체크인 기능
+- 배포
+  - AWS CodePipeline : GitHub - S3 배포 자동화
+  - AWS CloudFront :  HTTPS 및 빠른 배포
+  - AWS Route53 : 도메인 구입 및 HTTPS 인증서 발급
+
 </details>
 <br>
 
