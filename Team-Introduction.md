@@ -14,7 +14,7 @@
 
 <summary> Works </summary>
 <div markdown='1'>
-&nbsp; &nbsp; - 공통 <br>
+<li> - 공통 </li>
 &nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 기초 세팅 및 정리<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 DB Diagram, Flow Chart 작성<br>
 &nbsp; &nbsp; - 클라이언트<br>
