@@ -14,7 +14,6 @@
 
 <summary> Works </summary>
 <div markdown='1'>
-
 <li style='padding: 1rem 0'> 공통 </li>
 &nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 기초 세팅 및 정리<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 DB Diagram, Flow Chart 작성<br>
@@ -43,8 +42,8 @@
 <br>
 <details style='line-height: 1.5rem'>
 <summary> Works </summary>
-<div markdown='1'>
-&nbsp; &nbsp; - 공통 <br>
+<div>
+<ul> 공통 </ul>
 &nbsp; &nbsp; &nbsp; &nbsp; -백엔드 기초 환경 세팅 <br>
 &nbsp; &nbsp; - 백엔드 <br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 구글 소셜 로그인 구현 <br>
