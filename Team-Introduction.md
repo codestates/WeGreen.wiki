@@ -10,7 +10,7 @@
 - Stack : **`JavaScript`, `React`, `React Router`, `Redux`, `Styled-Components`, `AWS`(`CodePipeline`, `S3`, `CloudFront`, `Route53`)**
 
 <br>
-<details style='line-height: 1.5rem'>
+<details style='line-height: 2rem'>
 
 <summary> Works </summary>
 <div markdown='1'>
