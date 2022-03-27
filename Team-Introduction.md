@@ -14,8 +14,8 @@
 
 <summary> Works </summary>
 <div markdown='1'>
-<p></p>
-<li> 공통 </li>
+
+<li style='padding: 1rem 0'> 공통 </li>
 &nbsp; &nbsp; &nbsp; &nbsp; - GitHub 팀 Repository 기초 세팅 및 정리<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 DB Diagram, Flow Chart 작성<br>
 &nbsp; &nbsp; - 클라이언트<br>
