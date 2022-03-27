@@ -19,7 +19,9 @@
 &nbsp; &nbsp; &nbsp; &nbsp; - 프로젝트 DB Diagram, Flow Chart 작성<br>
 &nbsp; &nbsp; - 클라이언트<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 기초 파일, 컴포넌트 구조 세팅<br>
-&nbsp; &nbsp; &nbsp; &nbsp; - 마이페이지 및 회원정보수정 페이지<br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 사용자페이지 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - 사용자별 페이지 기능 구별 (자신, 다른 사용자) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; - 회원정보수정 페이지 <br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 생성 및 수정 페이지<br>
 &nbsp; &nbsp; &nbsp; &nbsp; - 챌린지 페이지 정보 조회 및 체크인 기능<br>
 &nbsp; &nbsp; - 배포<br>
